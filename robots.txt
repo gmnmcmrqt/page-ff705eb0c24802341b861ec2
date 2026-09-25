@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.614jea.cn/sitemap.xml
